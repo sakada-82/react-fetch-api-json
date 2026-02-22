@@ -1,0 +1,7 @@
+.nav-link:hover{
+    color: blue;
+}
+.nav-item{
+    color: black;
+    font-weight: bold;
+}
